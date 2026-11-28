@@ -12,6 +12,12 @@ PineappleTAK for the Tetra is the 6th-generation edition of [PineappleTAK for th
 
 ---
 
+## On the TAK map
+
+<p align="center"><img src="docs/atak-pineapple.jpg" width="49%" alt="ATAK: the Pineapple with evil-twin, deauth and open-AP alert markers, and the alerts in GeoChat (demo data)"> <img src="docs/wintak-pineapple.jpg" width="49%" alt="WinTAK: the Pineapple with the same alert markers and the alerts in chat (demo data)"></p>
+
+ATAK (left) and WinTAK (right): the Pineapple with its evil-twin, deauth and new open AP alert markers, and the same alerts in GeoChat. Shown from a Mark VII; the Tetra looks the same on the map. Real ATAK and WinTAK with demo data.
+
 ## What it does
 
 - **Position** from a USB GPS (u-blox and other NMEA receivers) or a position you set on the map. Sent as CoT, with the Pineapple's recon stats in the remarks if you want them.
